@@ -1,0 +1,24 @@
+{
+  "schema": "research-observability.v1",
+  "family": "BSD",
+  "observed_at": "2026-12-30T19:38:25.276Z",
+  "coverage_complete": false,
+  "nodes": [],
+  "repositories": [
+    {
+      "role": "book",
+      "pr_total": 0,
+      "pr_open": 0,
+      "pr_closed": 0,
+      "search_incomplete": false,
+      "source_head": "df1ba069472b6dac9a9e6702e45d8b2416b12ca5",
+      "workflow_runs_total": 0,
+      "latest_run": null,
+      "worker_enabled": null
+    }
+  ],
+  "history_metrics": {},
+  "automations": [],
+  "role": "book",
+  "visibility": "public"
+}
