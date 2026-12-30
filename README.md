@@ -1,2 +1,7 @@
-# BSDResearch
-Living research book: Birch and Swinnerton-Dyer conjecture, formal objectives, proofs and publication catalog
+# Birch–Swinnerton-Dyer and elliptic curves
+
+Living research book of Ilakkuvaselvi Manoharan. Concept-based catalog of research, papers and evidence; not the daily execution queue.
+
+## Living research book
+
+[Browse chapters](chapters/README.md) · [Repository role](designs/REPOSITORY_ROLE.md)
